@@ -1,0 +1,10 @@
+.env
+.netlify/
+node_modules/
+
+reports/
+
+
+# Claude
+.claude/
+CLAUDE.md
